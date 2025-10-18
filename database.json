@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "username": "zeyan",
+      "password": "zeyan",
+      "role": "admin",
+      "createdAt": "2025-10-18",
+      "activeUntil": "2030-05-15"
+    },
+    {
+      "username": "reseller1",
+      "password": "resellerpass",
+      "role": "reseller",
+      "createdAt": "2023-06-20",
+      "activeUntil": "2024-06-20"
+    },
+    {
+      "username": "user1",
+      "password": "userpass",
+      "role": "user",
+      "createdAt": "2023-07-10",
+      "activeUntil": "2024-01-10"
+    },
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2023-01-01",
+      "activeUntil": "2024-12-31"
+    }
+  ]
+}
